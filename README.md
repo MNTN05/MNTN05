@@ -23,12 +23,12 @@ I'm a computer science student passionate about building efficient backend syste
 
 **Technologies & Tools**
 
-![React](https://img.shields.io/badge/React-orange?style=flat&logo=react&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-orange?style=flat&logo=fastapi&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt%206-orange?style=flat&logo=qt&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET%2FWPF-orange?style=flat&logo=dotnet&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-orange?style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-orange?style=flat&logo=git&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt%206-41CD52?style=flat&logo=qt&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET%2FWPF-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 
 
