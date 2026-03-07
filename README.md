@@ -6,7 +6,7 @@
 
 ### About Me
 
-I'm a computer science student passionate about building efficient backend systems and crafting well-engineered software solutions. I enjoy working on challenging projects that push my problem-solving skills, and I'm always looking to learn new technologies and best practices. I have hands-on experience developing desktop applications, web services, and AI-driven tools. Outside of coding, I enjoy exploring mathematics, system design, and contributing to open-source projects.
+I'm a computer science student passionate about building efficient backend systems and crafting well-engineered software solutions. I enjoy working on challenging projects that push my problem-solving skills, and I'm always looking to learn new technologies and best practices. I have hands-on experience developing desktop applications, web services, and AI-driven tools.
 
 ---
 
