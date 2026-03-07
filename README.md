@@ -6,7 +6,7 @@
 
 ### About Me
 
-I'm a computer science student passionate about building efficient backend systems and crafting well-engineered software solutions.
+I'm a computer science student passionate about building efficient backend systems and crafting well-engineered software solutions. I enjoy working on challenging projects that push my problem-solving skills, and I'm always looking to learn new technologies and best practices. I have hands-on experience developing desktop applications, web services, and AI-driven tools. Outside of coding, I enjoy exploring mathematics, system design, and contributing to open-source projects.
 
 ---
 
@@ -14,12 +14,12 @@ I'm a computer science student passionate about building efficient backend syste
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-orange?style=flat&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B20-orange?style=flat&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-orange?style=flat&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-orange?style=flat&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-orange?style=flat&logo=javascript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-orange?style=flat&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B20-00599C?style=flat&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
 
 **Technologies & Tools**
 
@@ -30,26 +30,5 @@ I'm a computer science student passionate about building efficient backend syste
 ![Docker](https://img.shields.io/badge/Docker-orange?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-orange?style=flat&logo=git&logoColor=white)
 
----
 
-### 🚀 Featured Projects
 
-| Project | Description | Stack |
-|---|---|---|
-| [**V2X Safety Agent**](https://github.com/MNTN05/v2x-safety-agent) | AI-driven road safety simulation | Python · React · Gemini |
-| [**7 Wonders Duel**](https://github.com/MNTN05/7-wonders-duel) | Strategy board game clone | Modern C++ · Qt 6 |
-| [**Notepad++ Clone**](https://github.com/MNTN05/notepad-clone) | Feature-rich desktop text editor | C# · .NET · WPF |
-
----
-
-### 📬 Connect
-
-<p>
-  <a href="https://www.linkedin.com/in/david-gabriel-munteanu" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-orange?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Email-orange?style=flat&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
